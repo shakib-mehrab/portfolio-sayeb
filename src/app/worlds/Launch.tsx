@@ -26,7 +26,7 @@ export function Launch() {
         </motion.span>
       </h1>
       <motion.p {...rise(1.7)} className="mt-6 text-white/70 max-w-md leading-relaxed">
-        {hero.roles.join(' · ')} — {hero.classLabel}, {hero.schoolName}
+        {hero.roles.join(' · ')}<br />{hero.classLabel}, {hero.schoolName}
       </motion.p>
       <motion.div {...rise(1.85)} className="mt-9 flex flex-col items-center gap-6">
         <button onClick={() => flyTo('about')} className="btn-line sp-focus">

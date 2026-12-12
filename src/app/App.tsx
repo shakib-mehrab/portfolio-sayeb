@@ -6,7 +6,7 @@ import { pointer, startJourneyTracking } from './journey/store';
 import { Universe } from './universe/Universe';
 import { Launch } from './worlds/Launch';
 import { About } from './worlds/About';
-import { AdDeen } from './worlds/AdDeen';
+import { Projects } from './worlds/Projects';
 import { Hobbies } from './worlds/Hobbies';
 import { Dreams } from './worlds/Dreams';
 import { Missions } from './worlds/Missions';
@@ -47,7 +47,7 @@ export default function App() {
         <Transit to={1} line={<>Every explorer starts with <em>a question.</em></>} />
         <About />
         <Transit to={2} line={<>Some questions turn into things <em>you can hold.</em></>} />
-        <AdDeen />
+        <Projects />
         <Transit to={3} line={<>Between the big things, <em>small worlds</em> keep him curious.</>} />
         <Hobbies />
         <Transit to={4} line={<>Further out, where the maps are <em>still blank.</em></>} />

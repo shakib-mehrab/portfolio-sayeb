@@ -1,6 +1,7 @@
 import {
   AlarmClock, BookOpen, Clapperboard, Clock, Cloud, Dna, Earth, Flame, Handshake, Languages,
   ListChecks, Moon, MoonStar, Plane, Rocket, Stethoscope, Telescope, Video,
+  CalendarClock, Timer, NotebookPen, FileDown, GraduationCap, Users, WifiOff,
   Facebook, Instagram, MessageCircle, Twitter,
 } from 'lucide-react';
 import { Shuttlecock, Parachute, Beads } from './journey/icons';
@@ -21,6 +22,13 @@ import adDeenWakt from './assets/images/ad-deen/wakt-day.webp';
 import adDeenTracker from './assets/images/ad-deen/tracker-day.webp';
 import adDeenAzkhar from './assets/images/ad-deen/azkhar-day.webp';
 
+import focolmIcon from './assets/images/focolm/icon-192.png';
+import focolmRoutine from './assets/images/focolm/post-04.png';
+import focolmTimer from './assets/images/focolm/post-05.png';
+import focolmPrayer from './assets/images/focolm/post-11.png';
+import focolmFriends from './assets/images/focolm/post-17.png';
+import focolmReport from './assets/images/focolm/post-18.png';
+
 const socialLinks = [
   { icon: Facebook, label: 'Facebook', href: 'https://www.facebook.com/tasnim.sayeb.2025/', color: '#4F7DF7', username: 'tasnim.sayeb.2025' },
   { icon: Instagram, label: 'Instagram', href: 'https://www.instagram.com/tasnim_sayeb/', color: '#FF7AA2', username: '@tasnim_sayeb' },
@@ -38,7 +46,7 @@ export const portfolioData = {
   worlds: [
     { id: 'home', label: 'Launch', name: 'Home Base', aura: 'starlitAbyss', color: '#a5b4fc' },
     { id: 'about', label: 'About', name: 'Planet Curiosity', aura: 'orionDrift', color: '#7dd3fc', moons: 1, distance: 4.2 },
-    { id: 'projects', label: 'Ad-Deen', name: 'The Ad-Deen Star', aura: 'goldenDawn', color: '#fbbf24', star: true, distance: 8.6 },
+    { id: 'projects', label: 'Projects', name: "The Maker's Star", aura: 'goldenDawn', color: '#fbbf24', star: true, distance: 8.6 },
     { id: 'hobbies', label: 'Hobbies', name: 'The Hobby Belt', aura: 'galacticBloom', color: '#5eead4', ring: true, moons: 2, distance: 12.9 },
     { id: 'dreams', label: 'Dreams', name: 'Future Orbit', aura: 'sunsetOrchid', color: '#d8b4fe', moons: 1, distance: 21.4 },
     { id: 'missions', label: 'Missions', name: 'Mission Base', aura: 'aurora', color: '#6ee7b7', ring: true, distance: 33.0 },
@@ -52,12 +60,12 @@ export const portfolioData = {
     roles: ['Student', 'App Designer', 'Future Astronomer'],
     classLabel: 'Class 7',
     schoolName: 'Radiance School & College',
-    intro: 'A curious explorer who reads, learns languages, looks up at the stars, and has already helped design a real Android app.',
+    intro: 'A curious explorer who reads, learns languages, looks up at the stars, and has already helped create two real apps.',
     profileImageUrl: heroImage,
     profileImageAlt: 'Tasnim Al Hossain Sayeb',
     moonImageUrl: adDeenIcon,
     primaryCta: { label: 'Explore my universe', target: 'about' },
-    secondaryCta: { label: 'See Ad-Deen', target: 'projects' },
+    secondaryCta: { label: 'See my apps', target: 'projects' },
     socialLinks,
   },
 
@@ -72,12 +80,12 @@ export const portfolioData = {
     schoolName: 'Radiance School & College',
     paragraphs: [
       'I love discovering new things: learning languages, reading books, exploring science, and imagining the future.',
-      'I also helped design Ad-Deen, a real Android app. Working on it taught me that a good idea becomes great when it is simple, calm and easy to use.',
+      'I have also helped create two real apps: Ad-Deen, an Islamic companion for Android, and FocoLM, a study planner for students. Working on them taught me that a good idea becomes great when it is simple, calm and easy to use.',
     ],
     facts: [
       { label: 'Class', value: '7' },
       { label: 'School', value: 'Radiance' },
-      { label: 'Apps designed', value: '1' },
+      { label: 'Apps created', value: '2' },
     ],
     traits: ['Curious', 'Creative', 'Passionate'],
     log: [
@@ -132,6 +140,45 @@ export const portfolioData = {
           { label: 'Download app', href: 'https://github.com/shakib-mehrab/ad-deen/releases/latest', primary: true },
           { label: 'See the code', href: 'https://github.com/shakib-mehrab/ad-deen' },
         ],
+      },
+      {
+        name: 'FocoLM',
+        accent: '#5eead4',
+        tagline: 'Focus. Plan. Grow. A study planner for students',
+        icon: focolmIcon,
+        role: 'Idea, features and design',
+        teammate: 'Built with Claude, an AI by Anthropic',
+        description:
+          'FocoLM plans a student\'s whole day in one calm place: a 24-hour routine that tells you what to do right now, nine planners that print as clean A4 PDFs, a focus timer, prayer times for all 64 districts, SSC, HSC and admission exam planners, and friend groups with a leaderboard. Free, in Bangla and English, and it works offline.',
+        myPart: [
+          'Had the idea: a planner for students like me, in our own language',
+          'Decided which features go in and how every screen should look',
+          'Chose the colours and the logo, and tested it like a real student',
+        ],
+        features: [
+          { icon: CalendarClock, label: 'Daily routine' },
+          { icon: Timer, label: 'Focus timer' },
+          { icon: NotebookPen, label: '9 planners' },
+          { icon: FileDown, label: 'A4 PDF' },
+          { icon: MoonStar, label: 'Prayer times' },
+          { icon: GraduationCap, label: 'Exam prep' },
+          { icon: Users, label: 'Friend groups' },
+          { icon: WifiOff, label: 'Works offline' },
+        ],
+        stats: [
+          { value: '9', label: 'planners' },
+          { value: '64', label: 'districts' },
+          { value: '2', label: 'languages' },
+        ],
+        screenshotStyle: 'poster',
+        screenshots: [
+          { src: focolmRoutine, alt: 'FocoLM post about the printable daily routine', label: 'Daily routine' },
+          { src: focolmTimer, alt: 'FocoLM post about the focus timer', label: 'Focus timer' },
+          { src: focolmPrayer, alt: 'FocoLM post about prayer times for 64 districts', label: 'Prayer times' },
+          { src: focolmFriends, alt: 'FocoLM post about competing with friends', label: 'Friend groups' },
+          { src: focolmReport, alt: 'FocoLM post about the weekly report card', label: 'Weekly report' },
+        ],
+        links: [{ label: 'Open FocoLM', href: 'https://focolm.top', primary: true, kind: 'web' }],
       },
     ],
   },
