@@ -1,4 +1,9 @@
-import { Facebook, Instagram, MessageCircle, Twitter } from 'lucide-react';
+import {
+  AlarmClock, BookOpen, Clapperboard, Clock, Cloud, Dna, Earth, Flame, Handshake, Languages,
+  ListChecks, Moon, MoonStar, Plane, Rocket, Stethoscope, Telescope, Video,
+  Facebook, Instagram, MessageCircle, Twitter,
+} from 'lucide-react';
+import { Shuttlecock, Parachute, Beads } from './journey/icons';
 
 import heroImage from './assets/images/heroimae.jpg';
 import dreamImage from './assets/images/dreamphoto.jpg';
@@ -28,15 +33,16 @@ export const portfolioData = {
     brand: "Sayeb's Universe",
   },
 
-  // Order here is the order of the planets in the bottom navigation.
-  nav: [
-    { id: 'home', label: 'Home', color: 'var(--sp-gold)', size: 14, sun: true },
-    { id: 'about', label: 'About', color: 'var(--sp-cyan)', size: 9 },
-    { id: 'projects', label: 'Ad-Deen', color: 'var(--sp-gold)', size: 12 },
-    { id: 'hobbies', label: 'Hobbies', color: 'var(--sp-pink)', size: 10 },
-    { id: 'dreams', label: 'Dreams', color: 'var(--sp-violet)', size: 11 },
-    { id: 'missions', label: 'Missions', color: 'var(--sp-green)', size: 9 },
-    { id: 'contact', label: 'Contact', color: 'var(--sp-cyan)', size: 8 },
+  // The journey: each world is a planet you fly to, dive into and explore, in this order.
+  // aura = atmosphere recipe in journey/auras.ts (from auragradients.vercel.app, Nebula set).
+  worlds: [
+    { id: 'home', label: 'Launch', name: 'Home Base', aura: 'starlitAbyss', color: '#a5b4fc' },
+    { id: 'about', label: 'About', name: 'Planet Curiosity', aura: 'orionDrift', color: '#7dd3fc', moons: 1, distance: 4.2 },
+    { id: 'projects', label: 'Ad-Deen', name: 'The Ad-Deen Star', aura: 'goldenDawn', color: '#fbbf24', star: true, distance: 8.6 },
+    { id: 'hobbies', label: 'Hobbies', name: 'The Hobby Belt', aura: 'galacticBloom', color: '#5eead4', ring: true, moons: 2, distance: 12.9 },
+    { id: 'dreams', label: 'Dreams', name: 'Future Orbit', aura: 'sunsetOrchid', color: '#d8b4fe', moons: 1, distance: 21.4 },
+    { id: 'missions', label: 'Missions', name: 'Mission Base', aura: 'aurora', color: '#6ee7b7', ring: true, distance: 33.0 },
+    { id: 'contact', label: 'Contact', name: 'Ground Control', aura: 'quietGlow', color: '#99f6e4', moons: 1, distance: 40.1 },
   ],
 
   hero: {
@@ -75,10 +81,10 @@ export const portfolioData = {
     ],
     traits: ['Curious', 'Creative', 'Passionate'],
     log: [
-      { src: bookReadImage, caption: 'Book hunting 📚' },
+      { src: bookReadImage, caption: 'Book hunting' },
       { src: bookReadImage3, caption: 'Lost in a story' },
       { src: bookReadImage2, caption: 'One more page…' },
-      { src: streetImage, caption: 'Out exploring 🧭' },
+      { src: streetImage, caption: 'Out exploring' },
     ],
   },
 
@@ -101,14 +107,14 @@ export const portfolioData = {
           'Thought like a real user to keep it simple and calm',
         ],
         features: [
-          { emoji: '🕌', label: 'Prayer times' },
-          { emoji: '⏰', label: 'Waqt alarms' },
-          { emoji: '💯', label: 'Amal tracker' },
-          { emoji: '🔥', label: 'Streaks' },
-          { emoji: '📿', label: 'Tasbih' },
-          { emoji: '🌙', label: 'Night theme' },
-          { emoji: '🌐', label: 'বাংলা' },
-          { emoji: '☁️', label: 'Cloud sync' },
+          { icon: Clock, label: 'Prayer times' },
+          { icon: AlarmClock, label: 'Waqt alarms' },
+          { icon: ListChecks, label: 'Amal tracker' },
+          { icon: Flame, label: 'Streaks' },
+          { icon: Beads, label: 'Tasbih' },
+          { icon: Moon, label: 'Night theme' },
+          { icon: Languages, label: 'বাংলা' },
+          { icon: Cloud, label: 'Cloud sync' },
         ],
         stats: [
           { value: '7', label: 'prayer windows' },
@@ -136,13 +142,13 @@ export const portfolioData = {
     title: 'Planets I love visiting',
     subtitle: 'Every hobby is its own little world.',
     items: [
-      { title: 'Book Reading', emoji: '📚', color: '#4F7DF7', description: 'Lost in stories', ring: true },
-      { title: 'Language Learning', emoji: '🗣️', color: '#9B7BFF', description: 'Speaking the world' },
-      { title: 'Watching Movies', emoji: '🎬', color: '#FF7AA2', description: 'Cinematic adventures' },
-      { title: 'Badminton', emoji: '🏸', color: '#4ADE80', description: 'Smash and score', ring: true },
-      { title: 'Astronomy', emoji: '🔭', color: '#FFC93C', description: 'Exploring the cosmos' },
-      { title: 'Biology', emoji: '🧬', color: '#2DD4BF', description: 'How life works' },
-      { title: 'Exploring Islam', emoji: '🕌', color: '#F59E0B', description: 'Faith, culture and values', ring: true },
+      { title: 'Book Reading', icon: BookOpen, color: '#60a5fa', description: 'Lost in stories', ring: true },
+      { title: 'Language Learning', icon: Languages, color: '#a78bfa', description: 'Speaking the world' },
+      { title: 'Watching Movies', icon: Clapperboard, color: '#f472b6', description: 'Cinematic adventures' },
+      { title: 'Badminton', icon: Shuttlecock, color: '#4ade80', description: 'Smash and score', ring: true },
+      { title: 'Astronomy', icon: Telescope, color: '#fbbf24', description: 'Exploring the cosmos' },
+      { title: 'Biology', icon: Dna, color: '#2dd4bf', description: 'How life works' },
+      { title: 'Exploring Islam', icon: MoonStar, color: '#fb923c', description: 'Faith, culture and values', ring: true },
     ],
   },
 
@@ -153,11 +159,11 @@ export const portfolioData = {
     subtitle: 'The journey of a thousand miles begins with a single dream.',
     image: dreamImage,
     imageAlt: 'Sayeb looking at a poster that says Let your dreams take flight',
-    imageCaption: 'Let your dreams take flight ✈️',
+    imageCaption: 'Let your dreams take flight',
     items: [
-      { title: 'Astronomer', emoji: '🔭', color: '#9B7BFF', description: 'Discovering the secrets of the universe, one star at a time.' },
-      { title: 'Doctor', emoji: '🩺', color: '#4ADE80', description: 'Healing lives and making the world healthier.' },
-      { title: 'Social Influencer', emoji: '🎥', color: '#FF7AA2', description: 'Inspiring people and sharing positive vibes.' },
+      { title: 'Astronomer', icon: Telescope, color: '#c4b5fd', description: 'Discovering the secrets of the universe, one star at a time.' },
+      { title: 'Doctor', icon: Stethoscope, color: '#86efac', description: 'Healing lives and making the world healthier.' },
+      { title: 'Social Influencer', icon: Video, color: '#f9a8d4', description: 'Inspiring people and sharing positive vibes.' },
     ],
   },
 
@@ -167,19 +173,19 @@ export const portfolioData = {
     title: 'Missions awaiting launch',
     subtitle: 'Epic experiences on my list.',
     items: [
-      { title: 'Sky Diving', icon: '🪂', description: 'Feel the ultimate freedom' },
-      { title: 'Travel the World', icon: '✈️', description: 'Explore every continent' },
-      { title: 'Explore New Cultures', icon: '🌏', description: 'Experience diverse traditions' },
-      { title: 'Learn Many Languages', icon: '🗣️', description: 'Connect with the world' },
-      { title: 'Discover Space', icon: '🚀', description: 'Touch the stars' },
-      { title: 'Meet Inspiring People', icon: '🤝', description: 'Learn from the best' },
+      { title: 'Sky Diving', icon: Parachute, description: 'Feel the ultimate freedom' },
+      { title: 'Travel the World', icon: Plane, description: 'Explore every continent' },
+      { title: 'Explore New Cultures', icon: Earth, description: 'Experience diverse traditions' },
+      { title: 'Learn Many Languages', icon: Languages, description: 'Connect with the world' },
+      { title: 'Discover Space', icon: Rocket, description: 'Touch the stars' },
+      { title: 'Meet Inspiring People', icon: Handshake, description: 'Learn from the best' },
     ],
-    landmarks: ['🗼', '🗽', '🏰', '🗿', '🕌', '🏔️', '🏖️', '🌋', '🏛️', '⛩️'],
+    landmarks: ['Makkah', 'Paris', 'New York', 'Kyoto', 'Istanbul', 'Cairo', 'Himalayas', 'Reykjavík', 'Athens', 'Easter Island', 'Madinah', 'Petra'],
   },
 
   contact: {
     kicker: 'Ground control',
-    title: 'Send a signal 📡',
+    title: 'Send a signal',
     intro: 'Want to talk about space, science, books, apps, or just say hi? Pick a channel and send a message!',
     // Leave empty to hide the email button. Put a real address here to show it.
     email: '',
